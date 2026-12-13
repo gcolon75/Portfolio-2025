@@ -82,3 +82,8 @@ All commits are on `overhaul/main`, rebased onto `main` at 4601911.
   talent tree with rank nodes and segmented bars, detail card with "Earned in" project links, SVG emblems, Cinzel font
 - Verify: `npm test` 15/15 PASS, eslint PASS, `craco build` PASS, checked at desktop and 375px, no console errors
 - Live VI worker still needs `npx wrangler deploy` (blocked for Claude by a deploy permission check)
+
+## Workstream: Games link (owner request: "add the games link")
+- 0aeb4bf feat(nav): Games item in the header, opens https://gcolon75.github.io/games/ in a new tab
+- Tag `pre-overhaul` created at 4601911 (as recorded in HANDOFF.md) and pushed to origin
+- Verify: `CI=true npm run build` PASS, `npm test` PASS, nav alignment checked in browser at 1280px

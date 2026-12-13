@@ -41,6 +41,9 @@
 
 .nav-link {
   background: none;
+  display: inline-block;
+  text-decoration: none;
+  line-height: normal;
   color: var(--light-gray);
   font-size: 0.95rem;
   font-weight: 500;

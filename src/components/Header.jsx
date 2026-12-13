@@ -65,6 +65,7 @@ const Header = () => {
     { id: 'projects', label: 'Projects' },
     { id: 'writing', label: 'Writing' },
     { id: 'skills', label: 'Skills' },
+    { id: 'games', label: 'Games', href: 'https://gcolon75.github.io/games/' },
     { id: 'contact', label: 'Contact' }
   ];
 
@@ -83,6 +84,17 @@ const Header = () => {
         <ul className="nav-menu">
           {navItems.map((item) => (
             <li key={item.id}>
+              {item.href ? (
+                <a
+                  className="nav-link"
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${item.label} (opens in a new tab)`}
+                >
+                  {item.label}
+                </a>
+              ) : (
               <button
                 className={`nav-link ${activeSection === item.id ? 'active' : ''}`}
                 onClick={() => scrollToSection(item.id)}
@@ -90,6 +102,7 @@ const Header = () => {
               >
                 {item.label}
               </button>
+              )}
             </li>
           ))}
         </ul>
